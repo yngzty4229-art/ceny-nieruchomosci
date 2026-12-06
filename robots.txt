@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yngzty4229-art.github.io/ceny-nieruchomosci/sitemap.xml

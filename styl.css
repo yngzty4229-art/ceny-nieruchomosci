@@ -1,0 +1,18 @@
+:root{--tlo:#fff;--tekst:#1f2933;--szary:#5f6b7a;--linia:#e3e8ee;--akcent:#1d4ed8;--zielony:#15803d;--karta:#f7f9fb}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+color:var(--tekst);background:var(--tlo)}main,header,footer{max-width:980px;margin:0 auto;padding:0 18px}
+header{padding-top:14px;font-size:14px;color:var(--szary)}header a{color:var(--szary)}
+h1{font-size:28px;line-height:1.25;margin:18px 0 6px}h2{font-size:21px;margin:30px 0 10px}
+.pod{color:var(--szary);margin:0 0 18px}a{color:var(--akcent)}
+.karty{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.karta{background:var(--karta);border:1px solid var(--linia);border-radius:10px;padding:14px}
+.karta h3{margin:0 0 4px;font-size:15px;color:var(--szary);font-weight:600}.karta .duza{font-size:24px;font-weight:700}
+.karta p{margin:4px 0 0;font-size:14px;color:var(--szary)}.wzrost{color:var(--zielony)}.spadek{color:#b91c1c}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:7px 8px;border-bottom:1px solid var(--linia);
+text-align:right}th:first-child,td:first-child{text-align:left}th{color:var(--szary);font-weight:600}
+.tabela{overflow-x:auto}.wykres{margin:6px 0 4px}.wykres svg{width:100%;height:auto;max-width:640px}
+.cta{background:#eef4ff;border:1px solid #c7d7fe;border-radius:10px;padding:14px 16px;margin:24px 0}
+.cta p{margin:6px 0}.male{font-size:13px;color:var(--szary)}footer{margin:36px auto 30px;font-size:13px;color:var(--szary)}
+.lista{columns:3 200px;padding-left:18px}.lista li{margin:2px 0}
+#szukaj{width:100%;max-width:520px;font-size:17px;padding:10px 12px;border:1px solid #b8c2cc;border-radius:8px}
+#wyniki{list-style:none;padding:0;margin:8px 0 0;max-width:520px}#wyniki li{padding:6px 2px;border-bottom:1px solid var(--linia)}
